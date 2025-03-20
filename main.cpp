@@ -38,10 +38,16 @@ int main(int argc, char **argv)
     KCrash::initialize();
 
     app.setQuitOnLastWindowClosed(false);
-    KDBusService service;
+    KDBusService service(KDBusService::Unique);
 
     auto timer = new KTimerPref;
     timer->show();
+
+    QObject::connect(&service, &KDBusService::activateRequested, timer, [timer] {
+        timer->show();
+        timer->raise();
+        timer->activateWindow();
+    });
 
     return app.exec();
 }

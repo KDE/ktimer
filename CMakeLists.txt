@@ -34,7 +34,6 @@ find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS
     WidgetsAddons
     KIO
     DBusAddons
-    Notifications
     ConfigWidgets
     Crash
 )
@@ -68,7 +67,7 @@ ecm_add_app_icon(ktimer ICONS ${ICONS_SRCS})
 
 
 target_link_libraries(ktimer  KF6::I18n KF6::KIOWidgets KF6::ConfigWidgets
-    KF6::Notifications KF6::DBusAddons KF6::Crash)
+    KF6::DBusAddons KF6::Crash)
 
 target_link_libraries(ktimer KF6::StatusNotifierItem)
 

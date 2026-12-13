@@ -49,6 +49,7 @@
   <name xml:lang="sv">Ktimer</name>
   <name xml:lang="tr">K Sayaç</name>
   <name xml:lang="uk">KTimer</name>
+  <name xml:lang="uz">KTimer</name>
   <name xml:lang="vi">KTimer</name>
   <name xml:lang="zh-CN">KTimer 倒计时程序启动器</name>
   <name xml:lang="zh-TW">KTimer</name>
@@ -98,6 +99,7 @@
   <summary xml:lang="tr">Geri Sayım Başlatıcısı</summary>
   <summary xml:lang="ug">تەتۈر سانىغۇچنى قوزغاتقۇچ</summary>
   <summary xml:lang="uk">Таймер</summary>
+  <summary xml:lang="uz">Teskari sanoq işga tuşirgiçi</summary>
   <summary xml:lang="vi">Trình khởi chạy đếm ngược</summary>
   <summary xml:lang="zh-CN">倒计时程序启动器</summary>
   <summary xml:lang="zh-TW">倒數計時啟動器</summary>
@@ -149,6 +151,7 @@
     <p xml:lang="sv">Ktimer är ett litet verktyg för att köra program efter en viss tid. Det låter dig ange flera aktiviteter och ställa in en tidtagare för var och en av dem. Tidtagningen av varje aktivitet kan startas, stoppas, ändras eller upprepas.</p>
     <p xml:lang="tr">K Sayaç, belirli bir süreden sonra program başlatmak için kullanılan küçük bir araçtır. Birden çok görev girmenize ve belirteceğiniz sürelerden sonra onları çalıştırmanıza izin verir. Her bir görevin sayacı başlatılabilir, durdurulabilir, değiştirilebilir ve döngülenebilir.</p>
     <p xml:lang="uk">KTimer — невеличка програма для відкладеного запуску інших програм. За її допомогою ви зможете вказати декілька завдань і встановити для кожного з них таймер. Таймери для кожного з завдань можна запускати, зупиняти, змінювати або зациклювати.</p>
+    <p xml:lang="uz">KTimer — bu bir neça vaqtdan söng dasturlarni işga tuşiriş uçun kiçik vosita. U bir neçta vazifalarni kiritiş va ularning har biri uçun taymer örnatiş imkonini beradi. Har bir vazifa uçun taymerlarni boşlaş, töxtatiş, özgartiriş yoki takrorlaş mumkin.</p>
     <p xml:lang="vi">KTimer là một công cụ nhỏ để thực thi các chương trình sau một khoảng thời gian. Nó cho phép bạn nhập vào các tác vụ và đặt một bộ hẹn giờ cho mỗi cái. Các bộ hẹn giờ có thể được khởi động, dừng lại, thay đổi, hoặc lặp lại.</p>
     <p xml:lang="zh-CN">KTimer 是一款用于在倒计时结束后执行程序的简易工具程序。您可以在 KTimer 中创建多个任务，并且为每个任务单独设置倒计时。每个任务的倒计时可以单独启动、停止、更改或者循环运行。</p>
     <p xml:lang="zh-TW">KTimer 是讓您在一段時間之後執行程式的小型工具。它讓您輸入數個工作並為它們個別設定倒數計時。各個工作的計時器可以分別啟動、停止、變更或設定重複。</p>
@@ -208,6 +211,7 @@
       <caption xml:lang="sv">Inställningsfönster i Ktimer </caption>
       <caption xml:lang="tr">K Sayaç yapılandırma penceresi</caption>
       <caption xml:lang="uk">Вікно налаштовування KTimer</caption>
+      <caption xml:lang="uz">KTimer sozlaş oynasi</caption>
       <caption xml:lang="vi">Cửa sổ cấu hình KTimer</caption>
       <caption xml:lang="zh-CN">KTimer 配置窗口</caption>
       <caption xml:lang="zh-TW">KTimer 設定視窗</caption>

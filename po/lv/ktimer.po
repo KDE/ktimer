@@ -1,7 +1,7 @@
 # translation of ktimer.po to Latvian
 # Copyright (C) 2007, 2008 Free Software Foundation, Inc.
 #
-# Rihards Prieditis <RPrieditis@inbox.lv>, 2007.
+# SPDX-FileCopyrightText: 2007, 2026 Rihards Priedītis <rprieditis@gmail.com>
 # Maris Nartiss <maris.kde@gmail.com>, 2007.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
@@ -11,8 +11,8 @@ msgstr ""
 "Project-Id-Version: ktimer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:55+0000\n"
-"PO-Revision-Date: 2024-04-08 19:19+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -127,13 +127,13 @@ msgstr "Noņemt uzdevumu"
 #: prefwidget.ui:75
 #, kde-format
 msgid "Remove a task from the list."
-msgstr "Izņemt uzdevumu no saraksta."
+msgstr "Noņemt uzdevumu no saraksta."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_remove)
 #: prefwidget.ui:78
 #, kde-format
 msgid "&Remove"
-msgstr "&Izņemt"
+msgstr "&Noņemt"
 
 #. i18n: ectx: property (toolTip), widget (QSlider, m_slider)
 #: prefwidget.ui:116
@@ -163,13 +163,13 @@ msgstr "Sekunžu skaits atlasītajai laika atskaitei."
 #: prefwidget.ui:142
 #, kde-format
 msgid "Pause a countdown"
-msgstr "Apturēt atskaiti"
+msgstr "Pauzēt atskaiti"
 
 #. i18n: ectx: property (whatsThis), widget (QToolButton, m_pause)
 #: prefwidget.ui:145
 #, kde-format
 msgid "Use this to pause a timer countdown."
-msgstr "Ar šo var apturēt taimera skaitīšanu."
+msgstr "Ar šo var pauzēt taimera atskaiti."
 
 #. i18n: ectx: property (text), widget (QToolButton, m_pause)
 #: prefwidget.ui:148
@@ -187,7 +187,7 @@ msgstr "Sākt laika atskaiti"
 #: prefwidget.ui:158
 #, kde-format
 msgid "Use this to start or restart a countdown."
-msgstr "Lietojiet šo, lai sāktu vai turpinātu atskaiti."
+msgstr "Lietojiet šo, lai sāktu vai atsāktu atskaiti."
 
 #. i18n: ectx: property (text), widget (QToolButton, m_start)
 #: prefwidget.ui:161
@@ -205,7 +205,7 @@ msgstr "Apturēt laika atskaiti"
 #: prefwidget.ui:171
 #, kde-format
 msgid "Use this to stop the countdown for a task."
-msgstr "Lietojiet šo, lai apturētu skaitīšanu šim darbam."
+msgstr "Lietojiet šo, lai apturētu uzdevuma atskaiti."
 
 #. i18n: ectx: property (text), widget (QToolButton, m_stop)
 #: prefwidget.ui:174
@@ -237,7 +237,7 @@ msgstr "Iestatījumi"
 #, kde-format
 msgid ""
 "Check this box if you want your countdown to start over after it finishes"
-msgstr "Atzīmējiet, ja vēlaties, lai atskaite pēc beigšanās sāktos no sākums"
+msgstr "Atzīmējiet, ja vēlaties, lai atskaite pēc beigšanās sāktos no sākuma"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_loop)
 #: prefwidget.ui:215
@@ -261,13 +261,13 @@ msgstr "Ierakstiet sekundes"
 #: prefwidget.ui:232
 #, kde-format
 msgid "You can change the amount of time in the countdown here."
-msgstr "Šeit varat izmanīt skaitāmā laika ilgumu."
+msgstr "Šeit varat mainīt atskaites laiku."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_one)
 #: prefwidget.ui:242
 #, kde-format
 msgid "Check this box if you only want to open one copy of your program"
-msgstr "Atzīmējiet, ja vēlaties atvērt vienu programmas kopiju"
+msgstr "Atzīmējiet, ja vēlaties atvērt tikai vienu programmas kopiju"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_one)
 #: prefwidget.ui:245
@@ -279,7 +279,7 @@ msgstr "Atzīmējiet, ja vēlaties atvērt tikai vienu instanci"
 #: prefwidget.ui:248
 #, kde-format
 msgid "Start only &one instance"
-msgstr "Sākt tikai &vienu instanci"
+msgstr "Palaist tikai &vienu instanci"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, m_consecutive)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_consecutive)
